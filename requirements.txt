@@ -1,0 +1,8 @@
+numpy==1.23.5
+opencv-python==4.7.0.72
+pandas
+pillow
+cmake
+dlib
+face-recognition-models==0.3.0
+face-recognition==1.3.0
